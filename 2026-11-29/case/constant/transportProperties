@@ -1,0 +1,33 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  11                                    |
+|   \\  /    A nd           | Web:      www.OpenFOAM.org                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      transportProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+transportModel  Newtonian;
+
+nu              [0 2 -1 0 0 0 0] 0.00481; // chosen for Ra=1e4, Pr=0.71, L=1, DeltaT=10, beta=1/300, g=9.81
+
+Pr              0.71;
+
+beta            [0 0 0 -1 0 0 0] 0.003333; // 1/K
+
+TRef            300;
+
+// Calculation:
+// Ra = g * beta * DeltaT * L^3 / (nu * alpha) = 10000
+// alpha = nu / Pr
+// nu^2 / Pr = g*beta*DeltaT*L^3 / Ra ≈ 9.81*0.003333*10 / 10000 = 3.267e-5
+// nu ≈ 0.00481
+
+// ************************************************************************* //
