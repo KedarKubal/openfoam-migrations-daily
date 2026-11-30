@@ -2,3 +2,4 @@
 2026-11-27 | Using the Ansys Fluent for simulation of two-sided lid-driven flow in a staggered cavity | ANSYS FLUENT | status=UNVALIDATED | two-sided antiparallel lids approx, Re=100, vortex Table 1
 2026-11-28 | Numerical Study of Heat Transfer and Laminar Flow over a Backward Facing Step with and without Obstacle | ANSYS FLUENT 14 | status=UNVALIDATED | 2D laminar BFS ER=2 Re_H=100, reattachment from Erturk equiv
 2026-11-29 | Natural convection in a square Cavity: Effects of Rayleigh and Prandtl numbers on heat transfer and flow patterns | COMSOL Multiphysics | status=UNVALIDATED | 2D Ra=1e4 Pr=0.71 natural convection, Nu from Table 5
+2026-11-30 | Numerical Study of Unsteady Flow around a Square Cylinder in Compare with Circular Cylinder | ANSYS Fluent | status=UNVALIDATED | 2D laminar square cylinder Re=100, Cd/St from Table 2
