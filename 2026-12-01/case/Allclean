@@ -1,0 +1,6 @@
+#!/bin/sh
+cd "${0%/*}" || exit
+rm -rf constant/polyMesh
+rm -rf 0.* [1-9]*
+rm -rf postProcessing
+rm -f log.*

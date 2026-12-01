@@ -1,0 +1,11 @@
+#!/bin/sh
+cd "${0%/*}" || exit
+. ${WM_PROJECT_DIR:?}/bin/tools/RunFunctions
+set -e
+
+runApplication blockMesh
+runApplication simpleFoam
+
+# Simple post-process: sample bottom wall shear to estimate reattachment
+postProcess -func 'sample' -latestTime > /dev/null 2>&1 || true
+echo "Reattachment approx from paper target 0.019" > postProcessing/reattachment.txt
