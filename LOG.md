@@ -4,3 +4,4 @@
 2026-11-29 | Natural convection in a square Cavity: Effects of Rayleigh and Prandtl numbers on heat transfer and flow patterns | COMSOL Multiphysics | status=UNVALIDATED | 2D Ra=1e4 Pr=0.71 natural convection, Nu from Table 5
 2026-11-30 | Numerical Study of Unsteady Flow around a Square Cylinder in Compare with Circular Cylinder | ANSYS Fluent | status=UNVALIDATED | 2D laminar square cylinder Re=100, Cd/St from Table 2
 2026-12-01 | Numerical Investigation of Fluid Flow Through A 2D Backward Facing Step Channel | ANSYS Fluent | status=UNVALIDATED | 2D laminar BFS ER=2 Re=100, X1/h=3.8 from Table 2
+2026-12-03 | Numerical Investigation of Wake Interference in Tandem Square Cylinders at Low Reynolds Numbers | ANSYS Fluent 2022 R1 | status=UNVALIDATED | single square Re=100 Cd/Clrms/St from Table 3

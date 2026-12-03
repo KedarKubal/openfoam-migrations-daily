@@ -1,0 +1,4 @@
+quantity,value,tolerance,source
+Cd_mean,1.5260,0.15,Table 3 present study Re=100
+Cl_rms,0.1860,0.02,Table 3 present study Re=100
+St,0.1510,0.015,Table 3 present study Re=100
