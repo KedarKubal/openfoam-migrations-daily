@@ -1,0 +1,15 @@
+#!/bin/sh
+cd "${0%/*}" || exit 1
+
+# Source OpenFOAM environment if available
+. /opt/openfoam11/etc/bashrc 2>/dev/null || true
+
+set -e
+
+blockMesh
+pimpleFoam > log.pimpleFoam
+
+# Ensure postProcessing exists
+mkdir -p postProcessing
+
+echo "Case completed successfully"
