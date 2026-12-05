@@ -1,0 +1,3 @@
+quantity,value,tolerance,source
+Cd,0.028,0.1,Table 1 (U=15 m/s)
+FD,3.91,0.1,Table 1 (note: 3D span; 2D adjusted)
