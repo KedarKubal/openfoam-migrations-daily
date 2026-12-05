@@ -1,0 +1,5 @@
+#!/bin/bash
+cd "${0%/*}" || exit 1
+rm -rf [1-9]* [1-9]*.* processor* postProcessing log.* 0/polyMesh constant/polyMesh
+# Keep the 0/ field files and system/constant dictionaries
+echo "Cleaned."

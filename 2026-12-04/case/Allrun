@@ -1,0 +1,33 @@
+#!/bin/bash
+set -e
+
+# Allrun for 2D street canyon (Jandaghian 2018, ANSYS Fluent → OpenFOAM)
+# Exits non-zero on any failure so CI can detect solver problems.
+
+cd "${0%/*}" || exit 1
+
+# Source OpenFOAM if available (CI image usually has it)
+if [ -f /opt/openfoam*/etc/bashrc ]; then
+    # shellcheck disable=SC1091
+    source /opt/openfoam*/etc/bashrc 2>/dev/null || true
+elif [ -f /usr/lib/openfoam/openfoam*/etc/bashrc ]; then
+    # shellcheck disable=SC1091
+    source /usr/lib/openfoam/openfoam*/etc/bashrc 2>/dev/null || true
+fi
+
+echo "=== Cleaning previous run ==="
+./Allclean
+
+echo "=== blockMesh ==="
+blockMesh > log.blockMesh 2>&1
+
+echo "=== checkMesh ==="
+checkMesh > log.checkMesh 2>&1
+
+echo "=== simpleFoam (steady RANS + scalar transport) ==="
+simpleFoam > log.simpleFoam 2>&1
+
+echo "=== Done. Post-processing written to postProcessing/ ==="
+ls -la postProcessing/ 2>/dev/null || echo "(no postProcessing yet)"
+
+exit 0

@@ -1,0 +1,4 @@
+quantity,value,tolerance,unit,source
+U_inlet,2.0,0.05,m/s,Table 1 Scenario 1 (paper)
+C_leeward_gt_windward,1.0,0.0,ratio,Abstract + §3.2-3.3 (qualitative: leeward > windward)
+vortex_present,1.0,0.0,-,Fig. 3 description (clockwise primary vortex)
