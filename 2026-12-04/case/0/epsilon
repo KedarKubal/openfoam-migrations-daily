@@ -1,0 +1,57 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2412                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      epsilon;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+// epsilon = Cmu^0.75 * k^1.5 / L
+// Cmu=0.09, k=0.015, L=0.0042 → epsilon ≈ 0.072 m2/s3
+
+dimensions      [0 2 -3 0 0 0 0];
+
+internalField   uniform 0.072;
+
+boundaryField
+{
+    inlet
+    {
+        type            fixedValue;
+        value           uniform 0.072;
+    }
+    outlet
+    {
+        type            inletOutlet;
+        inletValue      uniform 0.072;
+        value           uniform 0.072;
+    }
+    top
+    {
+        type            zeroGradient;
+    }
+    bottom
+    {
+        type            epsilonWallFunction;
+        value           uniform 0.072;
+    }
+    buildingWalls
+    {
+        type            epsilonWallFunction;
+        value           uniform 0.072;
+    }
+    frontAndBack
+    {
+        type            empty;
+    }
+}
+
+// ************************************************************************* //
