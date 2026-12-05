@@ -1,0 +1,147 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2412                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      blockMeshDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+// Street canyon AR=1 (paper: Jandaghian 2018)
+// Domain: 0.18 m (x) x 0.24 m (y)
+// Buildings: h = 0.06 m, street width b = 0.06 m
+// Left building x=0..0.06, street x=0.06..0.12, right building x=0.12..0.18
+// Fluid: above roofs + full street height
+
+scale   1;
+
+vertices
+(
+    // Bottom of street (y=0)
+    (0.06 0    0)   // 0
+    (0.12 0    0)   // 1
+    (0.12 0    0.01)// 2
+    (0.06 0    0.01)// 3
+
+    // Roof level (y=0.06)
+    (0.00 0.06 0)   // 4
+    (0.06 0.06 0)   // 5
+    (0.12 0.06 0)   // 6
+    (0.18 0.06 0)   // 7
+    (0.18 0.06 0.01)// 8
+    (0.12 0.06 0.01)// 9
+    (0.06 0.06 0.01)//10
+    (0.00 0.06 0.01)//11
+
+    // Top of domain (y=0.24)
+    (0.00 0.24 0)   //12
+    (0.06 0.24 0)   //13
+    (0.12 0.24 0)   //14
+    (0.18 0.24 0)   //15
+    (0.18 0.24 0.01)//16
+    (0.12 0.24 0.01)//17
+    (0.06 0.24 0.01)//18
+    (0.00 0.24 0.01)//19
+);
+
+blocks
+(
+    // Street block (full height of canyon)
+    hex (0 1 6 5 3 2 9 10) (24 20 1) simpleGrading (1 1 1)
+
+    // Above left building
+    hex (4 5 13 12 11 10 18 19) (20 30 1) simpleGrading (1 1 1)
+
+    // Above street (continuation)
+    hex (5 6 14 13 10 9 17 18) (24 30 1) simpleGrading (1 1 1)
+
+    // Above right building
+    hex (6 7 15 14 9 8 16 17) (20 30 1) simpleGrading (1 1 1)
+);
+
+edges
+(
+);
+
+boundary
+(
+    inlet
+    {
+        type patch;
+        faces
+        (
+            (4 12 19 11)
+        );
+    }
+    outlet
+    {
+        type patch;
+        faces
+        (
+            (7 8 16 15)
+        );
+    }
+    top
+    {
+        type patch;
+        faces
+        (
+            (12 13 18 19)
+            (13 14 17 18)
+            (14 15 16 17)
+        );
+    }
+    bottom
+    {
+        type wall;
+        faces
+        (
+            (0 3 2 1)          // street floor
+        );
+    }
+    buildingWalls
+    {
+        type wall;
+        faces
+        (
+            // Left building right face (street side)
+            (5 10 3 0)
+            // Right building left face (street side)
+            (6 1 2 9)
+            // Left building top (roof)
+            (4 5 10 11)
+            // Right building top (roof)
+            (6 7 8 9)
+        );
+    }
+    frontAndBack
+    {
+        type empty;
+        faces
+        (
+            // front (z=0)
+            (0 1 6 5)
+            (4 5 13 12)
+            (5 6 14 13)
+            (6 7 15 14)
+            // back (z=0.01)
+            (3 10 9 2)
+            (11 19 18 10)
+            (10 18 17 9)
+            (9 17 16 8)
+        );
+    }
+);
+
+mergePatchPairs
+(
+);
+
+// ************************************************************************* //
