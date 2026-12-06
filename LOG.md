@@ -7,3 +7,4 @@
 2026-12-03 | Numerical Investigation of Wake Interference in Tandem Square Cylinders at Low Reynolds Numbers | ANSYS Fluent 2022 R1 | status=UNVALIDATED | single square Re=100 Cd/Clrms/St from Table 3
 2026-12-04 | Flow and Pollutant Dispersion Model in a 2D Urban Street Canyons Using Computational Fluid Dynamics | ANSYS Fluent 16.2 | status=UNVALIDATED | 2D AR=1 street canyon RNG k-ε U=2 m/s, leeward concentration bias
 2026-12-05 | Numerical Investigation of 2D Turbulent Flow past a Circular Cylinder at Lower Subcritical Reynolds Number | Ansys Fluent 19.1 | status=UNVALIDATED | 2D k-eps Re=5e4, Cd=0.028 from Table 1
+2026-12-06 | Computational Fluid Dynamic Simulation of Laminar Flow over a Flat Plate | ANSYS Fluent R18.1 | status=UNVALIDATED | 2D laminar flat plate L=1m U=1.5m/s, Nu_avg from Table 2
