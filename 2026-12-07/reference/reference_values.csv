@@ -1,0 +1,3 @@
+quantity,value,tolerance,source
+Cd,1.52,0.10,paper_Fig_or_Table_Re40
+Lw_over_D,2.24,0.15,paper_wake_length
