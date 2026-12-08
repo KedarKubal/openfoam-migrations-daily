@@ -1,0 +1,17 @@
+#!/bin/bash
+set -e
+cd "${0%/*}" || exit 1
+
+# Clean and mesh
+./Allclean
+blockMesh
+
+# Run solver
+simpleFoam
+
+# Check success
+if [ ! -d postProcessing ]; then
+    echo "ERROR: postProcessing not produced" >&2
+    exit 1
+fi
+echo "Case completed successfully"

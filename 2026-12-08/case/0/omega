@@ -1,0 +1,39 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      omega;
+}
+
+dimensions      [0 0 -1 0 0 0 0];
+
+internalField   uniform 200;
+
+boundaryField
+{
+    inlet
+    {
+        type            turbulentMixingLengthFrequencyInlet;
+        mixingLength    0.007;
+        value           uniform 200;
+    }
+    outlet
+    {
+        type            zeroGradient;
+    }
+    bottomWall
+    {
+        type            omegaWallFunction;
+        value           uniform 200;
+    }
+    topWall
+    {
+        type            omegaWallFunction;
+        value           uniform 200;
+    }
+    frontAndBack
+    {
+        type            empty;
+    }
+}
