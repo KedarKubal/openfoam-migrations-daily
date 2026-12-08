@@ -9,3 +9,4 @@
 2026-12-05 | Numerical Investigation of 2D Turbulent Flow past a Circular Cylinder at Lower Subcritical Reynolds Number | Ansys Fluent 19.1 | status=UNVALIDATED | 2D k-eps Re=5e4, Cd=0.028 from Table 1
 2026-12-06 | Computational Fluid Dynamic Simulation of Laminar Flow over a Flat Plate | ANSYS Fluent R18.1 | status=UNVALIDATED | 2D laminar flat plate L=1m U=1.5m/s, Nu_avg from Table 2
 2026-12-07 | Numerical Study of the Drag coefficient of an Infinite Circular Cylinder at Low and Moderate Reynolds Numbers using the FLUENT Code | FLUENT | status=UNVALIDATED | 2D laminar circular cylinder Re=40, Cd=1.52 from paper trends
+2026-12-08 | Comparison of turbulent flow simulation results in 2d backward facing step channel using Ansys Fluent and Comsol Multiphysics programs | Ansys Fluent | status=UNVALIDATED | 2D turbulent BFS SST Re_H~36k, Xr/H=6.26 NASA

@@ -1,0 +1,4 @@
+quantity,reference,tolerance,unit,source
+reattachment_x_over_H,6.26,0.15,-,NASA Driver-Seegmiller / paper Fig.3 discussion
+U_x_over_Uinf_at_xH6_yH1,0.55,0.10,-,typical recovery from paper velocity profiles Figs.4-6
+min_Cf_recirculation,-0.0015,0.0005,-,order of magnitude from paper Fig.3
