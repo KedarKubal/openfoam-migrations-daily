@@ -10,3 +10,4 @@
 2026-12-06 | Computational Fluid Dynamic Simulation of Laminar Flow over a Flat Plate | ANSYS Fluent R18.1 | status=UNVALIDATED | 2D laminar flat plate L=1m U=1.5m/s, Nu_avg from Table 2
 2026-12-07 | Numerical Study of the Drag coefficient of an Infinite Circular Cylinder at Low and Moderate Reynolds Numbers using the FLUENT Code | FLUENT | status=UNVALIDATED | 2D laminar circular cylinder Re=40, Cd=1.52 from paper trends
 2026-12-08 | Comparison of turbulent flow simulation results in 2d backward facing step channel using Ansys Fluent and Comsol Multiphysics programs | Ansys Fluent | status=UNVALIDATED | 2D turbulent BFS SST Re_H~36k, Xr/H=6.26 NASA
+2026-12-09 | Verification of Navier-Stokes Equations Analytical Solutions in ANSYS Fluent – Plane Poiseuille Flow | ANSYS Fluent | status=UNVALIDATED | 2D laminar channel H=0.02m, U_c analytical 0.0125 m/s from Fig. 2

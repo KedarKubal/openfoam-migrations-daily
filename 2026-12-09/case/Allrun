@@ -1,0 +1,19 @@
+#!/bin/bash
+set -e
+cd ${0%/*} || exit 1
+
+# Source OpenFOAM environment if available
+if [ -f /opt/openfoam/etc/bashrc ]; then
+    source /opt/openfoam/etc/bashrc
+fi
+
+blockMesh
+simpleFoam
+
+# Check if solver succeeded
+if [ $? -ne 0 ]; then
+    echo "Solver failed"
+    exit 1
+fi
+
+echo "Simulation completed successfully"
