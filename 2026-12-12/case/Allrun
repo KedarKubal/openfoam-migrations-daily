@@ -1,0 +1,10 @@
+#!/bin/sh
+cd "${0%/*}" || exit
+. ${WM_PROJECT_DIR:?}/bin/tools/RunFunctions
+set -e
+
+runApplication blockMesh
+runApplication simpleFoam
+
+# Ensure postProcessing exists
+mkdir -p postProcessing

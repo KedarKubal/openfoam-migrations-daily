@@ -1,0 +1,91 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2312                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      blockMeshDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+scale   1;
+
+// Axisymmetric wedge: half-radius R=0.007938 m, length L=0.16 m (~10 D), 5 deg wedge
+// Coarse-ish mesh for CI: 40 radial x 80 axial x 1
+
+vertices
+(
+    (0 0 0)
+    (0.16 0 0)
+    (0.16 0.007938 0)
+    (0 0.007938 0)
+    (0 0 0.000693)   // 5 deg approx sin(5°)*R ~0.000693
+    (0.16 0 0.000693)
+    (0.16 0.007938 0.000693)
+    (0 0.007938 0.000693)
+);
+
+blocks
+(
+    hex (0 1 2 3 4 5 6 7) (80 40 1) simpleGrading (1 1 1)
+);
+
+edges
+(
+);
+
+boundary
+(
+    inlet
+    {
+        type patch;
+        faces
+        (
+            (0 4 7 3)
+        );
+    }
+    outlet
+    {
+        type patch;
+        faces
+        (
+            (1 2 6 5)
+        );
+    }
+    wall
+    {
+        type wall;
+        faces
+        (
+            (3 7 6 2)
+        );
+    }
+    axis
+    {
+        type wedge;
+        faces
+        (
+            (0 1 5 4)
+        );
+    }
+    front
+    {
+        type wedge;
+        faces
+        (
+            (4 5 6 7)
+        );
+    }
+);
+
+mergePatchPairs
+(
+);
+
+// ************************************************************************* //
