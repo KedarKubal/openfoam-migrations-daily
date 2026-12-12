@@ -1,0 +1,3 @@
+quantity,reference_value,tolerance_percent,source,description
+U_centerline_outlet,1.6423,10,Figure 3 / analytical,Centerline axial velocity fully developed (2*Vavg)
+deltaP_over_L,analytical,10,eq (9),Pressure gradient for fully developed
