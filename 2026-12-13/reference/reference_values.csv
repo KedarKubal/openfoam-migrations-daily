@@ -1,0 +1,4 @@
+quantity,reference,tolerance,unit,source
+Ux_mid,0.5,0.05,m/s,analytical Couette linear profile U=y*Uwall at y=0.5H (paper Fig. 3 agreement)
+Ux_025,0.25,0.05,m/s,analytical at y=0.25H
+Ux_075,0.75,0.05,m/s,analytical at y=0.75H
