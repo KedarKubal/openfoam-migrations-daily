@@ -1,0 +1,6 @@
+#!/bin/bash
+set -e
+cd "${0%/*}" || exit
+. /opt/openfoam11/etc/bashrc || true
+blockMesh
+simpleFoam
