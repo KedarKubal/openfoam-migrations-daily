@@ -15,3 +15,4 @@
 2026-12-12 | Numerical simulation and validation of laminar flow through a 2D pipe using computational fluid dynamics | ANSYS Fluent 2019 R3 | status=UNVALIDATED | 2D axisym pipe Re=1500 V=0.8211 m/s, Umax=1.6423 from Fig 3
 2026-12-13 | Entry Length Requirements for Two- and Three-Dimensional Laminar Couette–Poiseuille Flows | ANSYS Fluent | status=UNVALIDATED | 2D pure Couette H=1m Uwall=1 m/s, Ux mid=0.5 analytical from linear profile
 2026-12-14 | Nonlinear Phenomena of Fluid Flow in a Bioinspired Two-Dimensional Geometric Symmetric Channel with Sudden Expansion and Contraction | Ansys Fluent | status=UNVALIDATED | 2D Er=6 Ar=1.78 Re=100 laminar, U0=1 at expansion center
+2026-12-15 | Development of a source code to analyze the effect of Reynolds number on a square lid driven cavity | ANSYS FLUENT | status=UNVALIDATED | 2D Re=1000 lid-driven cavity, u_min from Ghia Table I
