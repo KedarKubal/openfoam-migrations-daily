@@ -1,0 +1,3 @@
+quantity,reference,tolerance,unit,source
+u_probe1,-0.38289,0.1,m/s,Ghia et al. 1982 Table I y=0.1719 Re=1000 (paper compares to this)
+v_probe2,0.37095,0.1,m/s,Ghia et al. 1982 typical max v on horizontal centreline Re=1000
