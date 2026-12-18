@@ -17,3 +17,4 @@
 2026-12-14 | Nonlinear Phenomena of Fluid Flow in a Bioinspired Two-Dimensional Geometric Symmetric Channel with Sudden Expansion and Contraction | Ansys Fluent | status=UNVALIDATED | 2D Er=6 Ar=1.78 Re=100 laminar, U0=1 at expansion center
 2026-12-15 | Development of a source code to analyze the effect of Reynolds number on a square lid driven cavity | ANSYS FLUENT | status=UNVALIDATED | 2D Re=1000 lid-driven cavity, u_min from Ghia Table I
 2026-12-17 | NUMERICAL MODELING OF BACKWARD-FACING STEP FLOW VIA COMPUTATIONAL FLUID DYNAMICS | ANSYS Fluent 21 | status=UNVALIDATED | 2D approx RNG k-eps Re_h=5000, xr/h=5.92 from conclusion
+2026-12-18 | Laminar Wall Jet Flow and Heat Transfer over a Shallow Cavity | ANSYS FLUENT | status=UNVALIDATED | 2D laminar wall jet Re=100, vortex distance ~1.07 from text

@@ -1,0 +1,3 @@
+quantity,reference_value,tolerance,source
+U_probe1,0.5,0.1,Figure 3 approximate peak velocity scaling
+vortex_distance,1.07,0.15,Section 6.3 for Xu=1h
