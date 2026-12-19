@@ -1,0 +1,3 @@
+quantity,value,tolerance,source
+reattachment_length_over_step,4.91,0.1,Table 38: Ansys Fluent result (Lr/s)
+target_reattachment_length_over_step,5.0,0.1,Table 38: Experimental target (Lr/s)
