@@ -18,3 +18,4 @@
 2026-12-15 | Development of a source code to analyze the effect of Reynolds number on a square lid driven cavity | ANSYS FLUENT | status=UNVALIDATED | 2D Re=1000 lid-driven cavity, u_min from Ghia Table I
 2026-12-17 | NUMERICAL MODELING OF BACKWARD-FACING STEP FLOW VIA COMPUTATIONAL FLUID DYNAMICS | ANSYS Fluent 21 | status=UNVALIDATED | 2D approx RNG k-eps Re_h=5000, xr/h=5.92 from conclusion
 2026-12-18 | Laminar Wall Jet Flow and Heat Transfer over a Shallow Cavity | ANSYS FLUENT | status=UNVALIDATED | 2D laminar wall jet Re=100, vortex distance ~1.07 from text
+2026-12-19 | Low Reynolds Number Flow in a Channel with Sudden Asymmetric Expansion (VMFL064 / Armaly et al. 1983) | Ansys Fluent | status=UNVALIDATED | 2D laminar BFS Re=200, Lr/s=4.91 from Table 38
