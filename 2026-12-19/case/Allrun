@@ -1,0 +1,16 @@
+#!/bin/bash
+set -e
+cd "${0%/*}" || exit 1
+
+# Source OpenFOAM environment if available
+if [ -f /opt/openfoam11/etc/bashrc ]; then
+    source /opt/openfoam11/etc/bashrc
+fi
+
+blockMesh
+simpleFoam
+
+# Ensure postProcessing is written
+# Function objects write during run
+
+echo "Simulation completed successfully"
