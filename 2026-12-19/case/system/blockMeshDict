@@ -1,0 +1,119 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  11                                    |
+|   \\  /    A nd           | Web:      www.OpenFOAM.org                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      blockMeshDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+scale   1;
+
+// Geometry parameters (SI units)
+// Upstream: x = -0.2 to 0, y = 0.0049 to 0.0101 (hin=0.0052)
+// Downstream: x = 0 to 0.1, y = 0 to 0.0101 (hout=0.0101)
+// z = 0 to 0.001 (2D)
+
+vertices
+(
+    // Upstream block
+    (-0.2 0.0049 0)     // 0
+    ( 0   0.0049 0)     // 1
+    ( 0   0.0101 0)     // 2
+    (-0.2 0.0101 0)     // 3
+    (-0.2 0.0049 0.001) // 4
+    ( 0   0.0049 0.001) // 5
+    ( 0   0.0101 0.001) // 6
+    (-0.2 0.0101 0.001) // 7
+
+    // Downstream block
+    ( 0   0      0)     // 8
+    ( 0.1 0      0)     // 9
+    ( 0.1 0.0101 0)     // 10
+    ( 0   0.0101 0)     // 11
+    ( 0   0      0.001) // 12
+    ( 0.1 0      0.001) // 13
+    ( 0.1 0.0101 0.001) // 14
+    ( 0   0.0101 0.001) // 15
+);
+
+blocks
+(
+    // Upstream: 80 x 20 x 1
+    hex (0 1 2 3 4 5 6 7) (80 20 1) simpleGrading (1 1 1)
+    // Downstream: 60 x 40 x 1
+    hex (8 9 10 11 12 13 14 15) (60 40 1) simpleGrading (1 1 1)
+);
+
+edges
+(
+);
+
+boundary
+(
+    inlet
+    {
+        type patch;
+        faces
+        (
+            (0 4 7 3)
+        );
+    }
+    outlet
+    {
+        type patch;
+        faces
+        (
+            (9 13 14 10)
+        );
+    }
+    bottom
+    {
+        type wall;
+        faces
+        (
+            (8 12 13 9)
+        );
+    }
+    step
+    {
+        type wall;
+        faces
+        (
+            (1 5 12 8)
+        );
+    }
+    top
+    {
+        type wall;
+        faces
+        (
+            (3 7 6 2)
+            (11 15 14 10)
+        );
+    }
+    frontAndBack
+    {
+        type empty;
+        faces
+        (
+            (0 3 2 1)
+            (4 5 6 7)
+            (8 11 10 9)
+            (12 13 14 15)
+        );
+    }
+);
+
+mergePatchPairs
+(
+);
+
+// ************************************************************************* //
