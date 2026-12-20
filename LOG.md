@@ -19,3 +19,4 @@
 2026-12-17 | NUMERICAL MODELING OF BACKWARD-FACING STEP FLOW VIA COMPUTATIONAL FLUID DYNAMICS | ANSYS Fluent 21 | status=UNVALIDATED | 2D approx RNG k-eps Re_h=5000, xr/h=5.92 from conclusion
 2026-12-18 | Laminar Wall Jet Flow and Heat Transfer over a Shallow Cavity | ANSYS FLUENT | status=UNVALIDATED | 2D laminar wall jet Re=100, vortex distance ~1.07 from text
 2026-12-19 | Low Reynolds Number Flow in a Channel with Sudden Asymmetric Expansion (VMFL064 / Armaly et al. 1983) | Ansys Fluent | status=UNVALIDATED | 2D laminar BFS Re=200, Lr/s=4.91 from Table 38
+2026-12-20 | Laminar flow of non-Newtonian shear-thinning fluids in a T-channel | Ansys Fluent | status=UNVALIDATED | 2D Newtonian n=1 Re=100, recirculation length from paper
