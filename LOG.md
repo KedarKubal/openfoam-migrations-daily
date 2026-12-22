@@ -21,3 +21,4 @@
 2026-12-19 | Low Reynolds Number Flow in a Channel with Sudden Asymmetric Expansion (VMFL064 / Armaly et al. 1983) | Ansys Fluent | status=UNVALIDATED | 2D laminar BFS Re=200, Lr/s=4.91 from Table 38
 2026-12-20 | Laminar flow of non-Newtonian shear-thinning fluids in a T-channel | Ansys Fluent | status=UNVALIDATED | 2D Newtonian n=1 Re=100, recirculation length from paper
 2026-12-21 | Effect of Domain Size and Grid Spacing on Flow Past a Circular Cylinder at Low Reynolds Number | ANSYS Fluent | status=UNVALIDATED | 2D laminar Re=40, Cd=1.56 from Table 2
+2026-12-22 | CFD Analysis of Transition Models for Low-Reynolds Number Aerodynamics | ANSYS Fluent 2024 R1 | status=UNVALIDATED | 2D low-Re cambered plate Re=10000, Cl/Cd approx from figures, simplified flat plate
