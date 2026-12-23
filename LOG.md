@@ -22,3 +22,4 @@
 2026-12-20 | Laminar flow of non-Newtonian shear-thinning fluids in a T-channel | Ansys Fluent | status=UNVALIDATED | 2D Newtonian n=1 Re=100, recirculation length from paper
 2026-12-21 | Effect of Domain Size and Grid Spacing on Flow Past a Circular Cylinder at Low Reynolds Number | ANSYS Fluent | status=UNVALIDATED | 2D laminar Re=40, Cd=1.56 from Table 2
 2026-12-22 | CFD Analysis of Transition Models for Low-Reynolds Number Aerodynamics | ANSYS Fluent 2024 R1 | status=UNVALIDATED | 2D low-Re cambered plate Re=10000, Cl/Cd approx from figures, simplified flat plate
+2026-12-23 | Analysis for Uniform Laminar Flow Past Circular and Square Cylinder by CFD | ANSYS Fluent | status=UNVALIDATED | 2D laminar square Re=200, St=0.145 Cd~1.5 from Table 3
