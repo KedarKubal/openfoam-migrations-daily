@@ -23,3 +23,4 @@
 2026-12-21 | Effect of Domain Size and Grid Spacing on Flow Past a Circular Cylinder at Low Reynolds Number | ANSYS Fluent | status=UNVALIDATED | 2D laminar Re=40, Cd=1.56 from Table 2
 2026-12-22 | CFD Analysis of Transition Models for Low-Reynolds Number Aerodynamics | ANSYS Fluent 2024 R1 | status=UNVALIDATED | 2D low-Re cambered plate Re=10000, Cl/Cd approx from figures, simplified flat plate
 2026-12-23 | Analysis for Uniform Laminar Flow Past Circular and Square Cylinder by CFD | ANSYS Fluent | status=UNVALIDATED | 2D laminar square Re=200, St=0.145 Cd~1.5 from Table 3
+2026-12-24 | CFD Investigation of Boundary Layer Development in Laminar Flow over Flat Plates | ANSYS Fluent R2 2023 | status=UNVALIDATED | 2D laminar air flat plate Re_L=102688 U=1.5m/s Tw=400K, Nu from Tables 2-3
