@@ -1,0 +1,8 @@
+#!/bin/bash
+set -e
+cd "${0%/*}" || exit
+. ${WM_PROJECT_DIR:?}/bin/tools/RunFunctions
+runApplication blockMesh
+runApplication buoyantBoussinesqSimpleFoam
+# Ensure postProcessing exists even if early exit
+mkdir -p postProcessing

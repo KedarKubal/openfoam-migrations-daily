@@ -1,0 +1,4 @@
+quantity,reference,tolerance,unit,source
+average_Nu,407.73667,0.1,,Table 2 air CFD
+local_Nu_x0.5,52.9210,0.1,,Table 3 air Fluent at x=0.5
+local_Cf_x0.5,0.0048,0.1,,Table 4 air Fluent at x=0.5
