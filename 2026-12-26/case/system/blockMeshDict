@@ -1,0 +1,81 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      blockMeshDict;
+}
+
+// 2D channel with circular cylinder at origin, D=0.02 m
+// Domain: x from -0.4 to 1.0 (20D up, 50D down), y from -0.25 to 0.25 (25D)
+// Coarse mesh for CI: ~2000 cells
+// Note: full multi-block with arcs for cylinder recommended; this is placeholder channel.
+// Cylinder patch to be added via topoSet/createPatch or refined blockMesh.
+
+convertToMeters 1;
+
+vertices
+(
+    (-0.4 -0.25 0)
+    (1.0 -0.25 0)
+    (1.0 0.25 0)
+    (-0.4 0.25 0)
+    (-0.4 -0.25 0.01)
+    (1.0 -0.25 0.01)
+    (1.0 0.25 0.01)
+    (-0.4 0.25 0.01)
+);
+
+blocks
+(
+    hex (0 1 2 3 4 5 6 7) (80 40 1) simpleGrading (1 1 1)
+);
+
+edges
+(
+);
+
+boundary
+(
+    inlet
+    {
+        type patch;
+        faces
+        (
+            (0 4 7 3)
+        );
+    }
+    outlet
+    {
+        type patch;
+        faces
+        (
+            (1 2 6 5)
+        );
+    }
+    top
+    {
+        type wall;
+        faces
+        (
+            (3 7 6 2)
+        );
+    }
+    bottom
+    {
+        type wall;
+        faces
+        (
+            (0 1 5 4)
+        );
+    }
+    frontAndBack
+    {
+        type empty;
+        faces
+        (
+            (0 3 2 1)
+            (4 5 6 7)
+        );
+    }
+);

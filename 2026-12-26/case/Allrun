@@ -1,0 +1,22 @@
+#!/bin/bash
+set -e
+cd ${0%/*} || exit 1
+
+# Clean and mesh
+./Allclean
+blockMesh
+
+# Create cylinder patch if needed (topoSet example)
+# topoSet -dict system/topoSetDict
+# createPatch -overwrite
+
+# Run
+simpleFoam
+
+# Check success
+if [ $? -ne 0 ]; then
+    echo "Solver failed"
+    exit 1
+fi
+
+echo "Case completed successfully"
