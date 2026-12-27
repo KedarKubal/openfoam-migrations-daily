@@ -26,3 +26,4 @@
 2026-12-24 | CFD Investigation of Boundary Layer Development in Laminar Flow over Flat Plates | ANSYS Fluent R2 2023 | status=UNVALIDATED | 2D laminar air flat plate Re_L=102688 U=1.5m/s Tw=400K, Nu from Tables 2-3
 2026-12-25 | Numerical Analysis of Mixed Convective Heat Transfer from a Square Cylinder Utilizing Nanofluids with Multi-Phase Modelling Approach | ANSYS FLUENT 15.0.7 | status=UNVALIDATED | 2D laminar Re=10 base fluid, Cd=3.322 Nu=3.811 from Table 3
 2026-12-26 | Numerical Study of Heat Transfer and Fluid Flow over Circular Cylinders in 2D Cross Flow | ANSYS Fluent 19 | status=UNVALIDATED | 2D laminar circular cylinder Re=100, Cd=2.1989 Nu=11.483 from Table 1
+2026-12-27 | Numerical Study of Natural Convection in a Square Cavity Filled with Water | ANSYS Fluent 2019 R3 | status=UNVALIDATED | 2D Ra~1e5 water-filled square cavity, Nu_avg~4.52 literature
