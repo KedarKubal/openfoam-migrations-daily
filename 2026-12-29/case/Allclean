@@ -1,0 +1,7 @@
+#!/bin/bash
+cd "${0%/*}" || exit
+. ${WM_PROJECT_DIR:-/opt/openfoam11}/etc/bashrc || true
+rm -rf constant/polyMesh
+rm -rf postProcessing
+rm -f log.*
+rm -rf 0.* [1-9]*
