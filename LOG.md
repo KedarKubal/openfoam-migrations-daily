@@ -28,3 +28,4 @@
 2026-12-26 | Numerical Study of Heat Transfer and Fluid Flow over Circular Cylinders in 2D Cross Flow | ANSYS Fluent 19 | status=UNVALIDATED | 2D laminar circular cylinder Re=100, Cd=2.1989 Nu=11.483 from Table 1
 2026-12-27 | Numerical Study of Natural Convection in a Square Cavity Filled with Water | ANSYS Fluent 2019 R3 | status=UNVALIDATED | 2D Ra~1e5 water-filled square cavity, Nu_avg~4.52 literature
 2026-12-29 | Comparative study of simulation of incompressible two dimensional laminar Duct flow in ANSYS FLUENT™ and MATLAB™ | ANSYS FLUENT | status=UNVALIDATED | 2D laminar channel Re=100, Umax=1.5 analytical
+2026-12-30 | Wake Dynamics and Vortex Synchronization in Multi-Cylinder Arrays: A Computational Insight into Aerodynamic Performance and Flow Interference | ANSYS Fluent 2019 | status=UNVALIDATED | 2D laminar single square cylinder Re=100, Cd=1.50 St=0.150 from §4.2.2
