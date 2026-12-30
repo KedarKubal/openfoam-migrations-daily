@@ -1,0 +1,3 @@
+quantity,reference_value,tolerance_percent,source
+mean_Cd,1.50,10,paper section 4.2.2 Figure 4 for single square cylinder at Re=100
+St,0.150,10,paper section 4.2.2 St=0.150 at Re=100
