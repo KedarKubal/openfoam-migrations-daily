@@ -30,3 +30,4 @@
 2026-12-29 | Comparative study of simulation of incompressible two dimensional laminar Duct flow in ANSYS FLUENT™ and MATLAB™ | ANSYS FLUENT | status=UNVALIDATED | 2D laminar channel Re=100, Umax=1.5 analytical
 2026-12-30 | Wake Dynamics and Vortex Synchronization in Multi-Cylinder Arrays: A Computational Insight into Aerodynamic Performance and Flow Interference | ANSYS Fluent 2019 | status=UNVALIDATED | 2D laminar single square cylinder Re=100, Cd=1.50 St=0.150 from §4.2.2
 2026-12-31 | 2D Temperature Analysis of Energy and Exergy Characteristics of Laminar Steady Flow across a Square Cylinder under Strong Blockage | ANSYS-CFX | status=UNVALIDATED | 2D laminar square cylinder β=0.8 Re_B=40, front u/Uo~0.86 from abstract
+2027-01-01 | Numerical Investigation of Passive Flow Control over an External Backward-Facing Step Using Rigid and Elastic Plates | COMSOL Multiphysics | status=UNVALIDATED | baseline external BFS SA Re_theta=5000 xr/h=6.34 cB=0.205
